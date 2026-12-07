@@ -3,33 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VeloxVid — Do roteiro ao vídeo pronto, automaticamente</title>
-  <meta name="description" content="Cole o roteiro e o VeloxVid narra, busca as imagens de cada cena, aplica o estilo escolhido e monta o vídeo no seu PC. Para canais do YouTube. Windows 10/11." />
+  <title>VeloxVid — Do roteiro ao vídeo pronto com IA, automaticamente</title>
+  <meta name="description" content="Transforme roteiro em vídeo com IA no Windows: o VeloxVid narra, busca o visual de cada cena, aplica o estilo e monta o vídeo no seu PC. Para canais do YouTube." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://veloxvid.com/" />
-  <meta name="theme-color" content="#0e1117" />
+  <meta name="theme-color" content="#0A0A0A" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="VeloxVid" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:url" content="https://veloxvid.com/" />
-  <meta property="og:title" content="VeloxVid — Do roteiro ao vídeo pronto, automaticamente" />
-  <meta property="og:description" content="Cole o roteiro e o VeloxVid narra, busca as imagens de cada cena, aplica o estilo escolhido e monta o vídeo no seu PC. Para canais do YouTube." />
-  <meta property="og:image" content="https://veloxvid.com/assets/img/og-cover.jpg" />
+  <meta property="og:title" content="VeloxVid — Do roteiro ao vídeo pronto com IA, automaticamente" />
+  <meta property="og:description" content="Transforme roteiro em vídeo com IA no Windows: o VeloxVid narra, busca o visual de cada cena, aplica o estilo e monta o vídeo no seu PC. Para canais do YouTube." />
+  <meta property="og:image" content="https://veloxvid.com/assets/img/og-cover-v2.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="VeloxVid: do roteiro ao vídeo pronto, automaticamente" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="VeloxVid — Do roteiro ao vídeo pronto, automaticamente" />
+  <meta name="twitter:title" content="VeloxVid — Do roteiro ao vídeo pronto com IA, automaticamente" />
   <meta name="twitter:description" content="Cole o roteiro e o VeloxVid narra, busca as imagens de cada cena, aplica o estilo escolhido e monta o vídeo no seu PC." />
-  <meta name="twitter:image" content="https://veloxvid.com/assets/img/og-cover.jpg" />
+  <meta name="twitter:image" content="https://veloxvid.com/assets/img/og-cover-v2.jpg" />
+  <meta name="twitter:image:alt" content="VeloxVid: do roteiro ao vídeo pronto, automaticamente" />
 
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/assets/img/icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="stylesheet" href="/assets/tokens.css" />
   <link rel="stylesheet" href="/assets/site.css" />
   <script>document.documentElement.classList.add('js');</script>
 
@@ -42,16 +46,40 @@
         "@id": "https://veloxvid.com/#org",
         "name": "VeloxVid",
         "url": "https://veloxvid.com/",
-        "logo": "https://veloxvid.com/logo.png",
-        "email": "contato@veloxvid.com"
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://veloxvid.com/logo-v2.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "contato@veloxvid.com",
+        "sameAs": ["https://github.com/wyllenlima/VeloxVid-releases"]
       },
       {
         "@type": "WebSite",
         "@id": "https://veloxvid.com/#site",
         "url": "https://veloxvid.com/",
         "name": "VeloxVid",
+        "alternateName": "veloxvid.com",
+        "description": "Transforme roteiro em vídeo com IA no Windows: o VeloxVid narra, busca o visual de cada cena, aplica o estilo e monta o vídeo no seu PC. Para canais do YouTube.",
         "inLanguage": "pt-BR",
         "publisher": { "@id": "https://veloxvid.com/#org" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://veloxvid.com/#page",
+        "url": "https://veloxvid.com/",
+        "name": "VeloxVid — Do roteiro ao vídeo pronto com IA, automaticamente",
+        "description": "Transforme roteiro em vídeo com IA no Windows: o VeloxVid narra, busca o visual de cada cena, aplica o estilo e monta o vídeo no seu PC. Para canais do YouTube.",
+        "inLanguage": "pt-BR",
+        "isPartOf": { "@id": "https://veloxvid.com/#site" },
+        "about": { "@id": "https://veloxvid.com/#app" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://veloxvid.com/assets/img/og-cover-v2.jpg",
+          "width": 1200,
+          "height": 630
+        }
       },
       {
         "@type": "SoftwareApplication",
@@ -59,9 +87,27 @@
         "name": "VeloxVid",
         "operatingSystem": "Windows 10, Windows 11",
         "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Produção de vídeo",
         "description": "Aplicativo para Windows que transforma um roteiro em vídeo montado: narra, busca o visual de cada cena, aplica o estilo escolhido e gera o MP4 no computador do usuário.",
         "url": "https://veloxvid.com/",
-        "image": "https://veloxvid.com/assets/img/og-cover.jpg",
+        "inLanguage": "pt-BR",
+        "image": "https://veloxvid.com/assets/img/og-cover-v2.jpg",
+        "screenshot": [
+          { "@type": "ImageObject", "url": "https://veloxvid.com/assets/img/por-dentro-produzir.webp", "caption": "Tela Produzir do VeloxVid: o pedido do vídeo em quatro etapas, com a prévia de cada estilo" },
+          { "@type": "ImageObject", "url": "https://veloxvid.com/assets/img/por-dentro-editor.webp", "caption": "Editor de vídeo do VeloxVid: cenas, narração e legendas na linha do tempo" },
+          { "@type": "ImageObject", "url": "https://veloxvid.com/assets/img/por-dentro-video.webp", "caption": "Vídeo pronto no VeloxVid, com as ações de troca de cenas, tags e descrição e exportação" }
+        ],
+        "featureList": [
+          "Produção automática, do roteiro ao vídeo montado",
+          "Narração por voz sintética ou com o áudio do usuário",
+          "Visual para cada cena, com acervos de fotos e vídeos e imagens por IA",
+          "17 estilos visuais, com peças gráficas e trilhas",
+          "Cenas desenhadas: desenhos, gráficos e esquemas no ritmo da narração",
+          "Editor de vídeo com legendas automáticas e tradução das legendas",
+          "Tags e descrição com capítulos",
+          "Transcrição de áudio e vídeo no computador",
+          "Custo e tempo de cada produção, por serviço e por etapa"
+        ],
         "publisher": { "@id": "https://veloxvid.com/#org" },
         "offers": [
           { "@type": "Offer", "name": "Mensal", "price": "299.00", "priceCurrency": "BRL", "url": "https://veloxvid.com/planos" },
@@ -76,11 +122,33 @@
 
 <body>
 
+  <!-- Desenhos da marca e ícones de linha (Lucide, licença ISC), usados na página com <use> -->
+  <svg class="vv-sprite" aria-hidden="true" focusable="false">
+    <symbol id="vv-logo" viewBox="0 0 5122 825"><g style="fill:var(--vv-destaque)"><path d="M0.00 0.00 L0.00 825.00 L42.11 800.94 L212.05 121.17 Z"/><path d="M174.45 725.31 L318.83 642.81 L419.59 239.77 L311.31 177.89 Z"/><path d="M451.17 567.19 L721.88 412.50 L518.85 296.48 Z"/></g><path style="fill:var(--vv-texto-1)" transform="translate(919.88 82.50)" d="M212.0 660 4.0 0H180.0L316.0 526H319.0L452.0 0H628.0L420.0 660Z M642.0 660V0H804.0V660ZM763.0 660V525H1114.0V660ZM763.0 388V267H1068.0V388ZM763.0 135V0H1114.0V135Z M1152.0 660V0H1314.0V660ZM1180.0 660V522H1565.0V660Z M1870.0 674Q1800.0 674 1744.0 652.0Q1688.0 630 1649.0 587.0Q1610.0 544 1589.5 480.0Q1569.0 416 1569.0 333Q1569.0 215 1607.5 138.5Q1646.0 62 1715.5 24.0Q1785.0 -14 1876.0 -14Q1946.0 -14 2001.5 7.5Q2057.0 29 2096.0 72.0Q2135.0 115 2155.5 179.5Q2176.0 244 2176.0 329Q2176.0 415 2154.5 480.0Q2133.0 545 2092.5 588.0Q2052.0 631 1995.5 652.5Q1939.0 674 1870.0 674ZM1876.0 541Q1921.0 541 1950.5 518.5Q1980.0 496 1994.5 450.5Q2009.0 405 2009.0 336Q2009.0 263 1993.5 215.0Q1978.0 167 1947.5 142.5Q1917.0 118 1871.0 118Q1827.0 118 1797.0 141.5Q1767.0 165 1752.0 212.0Q1737.0 259 1737.0 329Q1737.0 382 1745.5 422.0Q1754.0 462 1771.5 488.5Q1789.0 515 1815.0 528.0Q1841.0 541 1876.0 541Z M2184.0 660 2377.0 333 2184.0 0H2376.0L2482.0 247H2484.0L2587.0 0H2784.0L2592.0 331L2785.0 660H2587.0L2485.0 407H2483.0L2376.0 660Z M2978.0 660 2770.0 0H2946.0L3082.0 526H3085.0L3218.0 0H3394.0L3186.0 660Z M3408.0 660V0H3571.0V660Z M3695.0 660V525H3866.0Q3904.0 525 3936.5 509.0Q3969.0 493 3989.0 451.5Q4009.0 410 4009.0 332Q4009.0 276 3998.0 238.0Q3987.0 200 3966.5 177.5Q3946.0 155 3916.5 145.0Q3887.0 135 3849.0 135H3695.0V0H3842.0Q3959.0 0 4033.0 39.0Q4107.0 78 4142.0 150.5Q4177.0 223 4177.0 324Q4177.0 402 4159.5 459.0Q4142.0 516 4111.0 555.0Q4080.0 594 4041.0 617.0Q4002.0 640 3958.0 650.0Q3914.0 660 3871.0 660ZM3621.0 660V0H3783.0V660Z"/></symbol>
+    <symbol id="vv-mark" viewBox="0 0 722 825"><g style="fill:var(--vv-destaque)"><path d="M0.00 0.00 L0.00 825.00 L42.11 800.94 L212.05 121.17 Z"/><path d="M174.45 725.31 L318.83 642.81 L419.59 239.77 L311.31 177.89 Z"/><path d="M451.17 567.19 L721.88 412.50 L518.85 296.48 Z"/></g></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+    <symbol id="i-key-round" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-pen-tool" viewBox="0 0 24 24"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></symbol>
+    <symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-circle-dollar-sign" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></symbol>
+    <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-clapperboard" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+    <symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+
   <!-- ─── NAV ─── -->
   <nav id="nav" aria-label="Principal">
     <div class="container">
       <div class="nav-inner">
-        <a href="#" class="nav-logo" aria-label="VeloxVid, início"><img src="/assets/img/logo-64.png" alt="" width="28" height="28" />Velox<span>Vid</span></a>
+        <a href="#" class="nav-logo" aria-label="VeloxVid, início"><svg class="vv-logo" width="137" height="22" role="img" aria-label="VeloxVid"><use href="#vv-logo"/></svg></a>
         <ul class="nav-links" id="navLinks">
           <li><a href="#how">Como funciona</a></li>
           <li><a href="#features">Recursos</a></li>
@@ -110,9 +178,8 @@
             WINDOWS · PRODUÇÃO AUTOMÁTICA · NO SEU COMPUTADOR
           </div>
           <h1>
-            Do roteiro ao<br>
-            <span class="accent">vídeo pronto.</span>
-            <span class="line-2">Automaticamente.</span>
+            Do roteiro ao vídeo pronto.
+            <span class="accent">Automaticamente.</span>
           </h1>
           <p class="hero-sub">
             Cole o roteiro ou envie a narração. O VeloxVid narra, encontra o visual de cada cena, aplica o estilo que você escolher e monta o vídeo no seu computador.
@@ -131,9 +198,7 @@
             <p class="sr-only">Ilustração animada do VeloxVid em três atos: o roteiro colado, a produção passando pelas etapas Preparação, Vídeos reais, Imagens de IA e Montagem, e o vídeo pronto.</p>
             <div class="mockup-window" id="heroActs">
               <div class="mockup-titlebar" aria-hidden="true">
-                <span class="titlebar-dot td-red"></span>
-                <span class="titlebar-dot td-amber"></span>
-                <span class="titlebar-dot td-green"></span>
+                <svg class="titlebar-mark" width="12" height="14" aria-hidden="true"><use href="#vv-mark"/></svg>
                 <span class="titlebar-name" id="heroActName">veloxvid — acompanhar</span>
               </div>
 
@@ -175,19 +240,19 @@
                   </div>
                   <div class="mock-stages">
                     <div class="mock-stage anim" style="--d: 0.7s">
-                      <div class="mock-stage-head"><span class="mock-stage-mark">✓</span>Preparação</div>
+                      <div class="mock-stage-head"><span class="mock-stage-mark"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Preparação</div>
                       <div class="mock-stage-detail">narração, transcrição e plano</div>
                     </div>
                     <div class="mock-stage anim" style="--d: 2s">
-                      <div class="mock-stage-head"><span class="mock-stage-mark">✓</span>Vídeos reais</div>
+                      <div class="mock-stage-head"><span class="mock-stage-mark"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Vídeos reais</div>
                       <div class="mock-stage-detail">busca em acervos, cena a cena</div>
                     </div>
                     <div class="mock-stage anim" style="--d: 3.2s">
-                      <div class="mock-stage-head"><span class="mock-stage-mark">✓</span>Imagens de IA</div>
+                      <div class="mock-stage-head"><span class="mock-stage-mark"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Imagens de IA</div>
                       <div class="mock-stage-detail">onde faltou material</div>
                     </div>
                     <div class="mock-stage anim" style="--d: 4.5s">
-                      <div class="mock-stage-head"><span class="mock-stage-mark">✓</span>Montagem</div>
+                      <div class="mock-stage-head"><span class="mock-stage-mark"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Montagem</div>
                       <div class="mock-stage-detail">juntando as cenas e o som</div>
                     </div>
                   </div>
@@ -212,7 +277,7 @@
                       <span class="mock-job-title">A história do café</span>
                       <span class="mock-job-meta">MP4 salvo neste computador</span>
                     </div>
-                    <span class="mock-pill done">✓ entregue</span>
+                    <span class="mock-pill done"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>entregue</span>
                   </div>
                 </div>
 
@@ -247,10 +312,10 @@
   <div class="trust-bar">
     <div class="container">
       <ul class="trust-inner">
-        <li class="trust-item"><span class="trust-icon" aria-hidden="true">💻</span>Roda no seu Windows</li>
-        <li class="trust-item"><span class="trust-icon" aria-hidden="true">🎨</span>17 estilos visuais</li>
-        <li class="trust-item"><span class="trust-icon" aria-hidden="true">✂️</span>Editor de vídeo incluído</li>
-        <li class="trust-item"><span class="trust-icon" aria-hidden="true">🔑</span>Suas contas, suas chaves</li>
+        <li class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg>Roda no seu Windows</li>
+        <li class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg>17 estilos visuais</li>
+        <li class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg>Editor de vídeo incluído</li>
+        <li class="trust-item"><svg class="icon" aria-hidden="true"><use href="#i-key-round"/></svg>Suas contas, suas chaves</li>
       </ul>
     </div>
   </div>
@@ -300,7 +365,7 @@
 
       <div class="features-grid">
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">🗣</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-audio-lines"/></svg></div>
           <h3 class="feat-title">Narração</h3>
           <p class="feat-desc">Voz sintética no idioma do roteiro, ou o seu próprio áudio.</p>
           <ul class="feat-tags">
@@ -310,7 +375,7 @@
         </article>
 
         <article class="feature-card wide fade-up">
-          <div class="feat-icon" aria-hidden="true">🔎</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></div>
           <h3 class="feat-title">Visual para cada cena</h3>
           <p class="feat-desc">Busca material real em acervos de fotos e vídeos e, quando falta, gera a imagem com IA. Cada cena do roteiro recebe o seu próprio visual.</p>
           <ul class="feat-tags">
@@ -323,7 +388,7 @@
         <article class="feature-card full fade-up" id="cenas-desenhadas">
           <div class="feat-split">
             <div>
-              <div class="feat-icon" aria-hidden="true">✏️</div>
+              <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-pen-tool"/></svg></div>
               <h3 class="feat-title">Cenas desenhadas <span class="feat-new">novo</span></h3>
               <p class="feat-desc">Trechos do vídeo viram desenhos, gráficos e esquemas feitos para o que a narração está dizendo, e cada coisa aparece na palavra em que é dita. Você escolhe quanto do vídeo: pouco, metade ou quase tudo. Funciona com qualquer estilo.</p>
               <ul class="feat-tags">
@@ -346,7 +411,7 @@
         </article>
 
         <article class="feature-card wide fade-up">
-          <div class="feat-icon" aria-hidden="true">🎨</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg></div>
           <h3 class="feat-title">Estilo visual</h3>
           <p class="feat-desc">O Clássico, de cortes limpos, e 17 estilos com peças gráficas, trilhas e efeitos sonoros aplicados sozinhos. Você escolhe o de cada vídeo e pode ajustar a cor de destaque e as fontes das peças.</p>
           <ul class="feat-tags styles" aria-label="Os 18 estilos: o Clássico e 17 com peças gráficas">
@@ -372,7 +437,7 @@
         </article>
 
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">🧑</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-user-round"/></svg></div>
           <h3 class="feat-title">Apresentador</h3>
           <p class="feat-desc">Um avatar do canal aparece nos trechos que você escolher.</p>
           <ul class="feat-tags">
@@ -382,7 +447,7 @@
         </article>
 
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">✂️</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg></div>
           <h3 class="feat-title">Editor de vídeo</h3>
           <p class="feat-desc">Linha do tempo, legendas automáticas e tradução das legendas, para o ajuste final.</p>
           <ul class="feat-tags">
@@ -393,7 +458,7 @@
         </article>
 
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">🏷</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg></div>
           <h3 class="feat-title">Tags e descrição</h3>
           <p class="feat-desc">Descrição com capítulos e tags a partir do vídeo pronto.</p>
           <ul class="feat-tags">
@@ -403,7 +468,7 @@
         </article>
 
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">💲</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-circle-dollar-sign"/></svg></div>
           <h3 class="feat-title">Custo e tempo à vista</h3>
           <p class="feat-desc">Cada produção mostra quanto gastou em cada serviço e quanto durou cada etapa.</p>
           <ul class="feat-tags">
@@ -427,7 +492,7 @@
       <div class="inside-grid">
         <figure class="inside-shot inside-wide fade-up">
           <a class="inside-frame" href="/assets/img/por-dentro-produzir.webp" target="_blank" rel="noopener">
-            <span class="inside-bar" aria-hidden="true"><span class="titlebar-dot td-red"></span><span class="titlebar-dot td-amber"></span><span class="titlebar-dot td-green"></span><span class="titlebar-name">veloxvid — produzir</span></span>
+            <span class="inside-bar" aria-hidden="true"><svg class="titlebar-mark" width="12" height="14" aria-hidden="true"><use href="#vv-mark"/></svg><span class="titlebar-name">veloxvid — produzir</span></span>
             <img src="/assets/img/por-dentro-produzir.webp" alt="Tela Produzir do VeloxVid no passo Estilo: as quatro etapas do pedido (Canal e conteúdo, Estilo, Ajustes e Revisão) e os primeiros estilos com prévia: Clássico, Broadcast, Dossiê e Kinético." width="1600" height="594" loading="lazy" decoding="async" />
           </a>
           <figcaption><strong>Peça o vídeo em quatro etapas.</strong> Só a primeira é obrigatória. No passo Estilo, cada estilo aparece com uma prévia.</figcaption>
@@ -436,14 +501,14 @@
         <div class="inside-row">
           <figure class="inside-shot fade-up" style="--ar: 1.6">
             <a class="inside-frame" href="/assets/img/por-dentro-editor.webp" target="_blank" rel="noopener">
-              <span class="inside-bar" aria-hidden="true"><span class="titlebar-dot td-red"></span><span class="titlebar-dot td-amber"></span><span class="titlebar-dot td-green"></span><span class="titlebar-name">veloxvid — editar vídeo</span></span>
+              <span class="inside-bar" aria-hidden="true"><svg class="titlebar-mark" width="12" height="14" aria-hidden="true"><use href="#vv-mark"/></svg><span class="titlebar-name">veloxvid — editar vídeo</span></span>
               <img src="/assets/img/por-dentro-editor.webp" alt="Editor de vídeo do VeloxVid com “A história do café” aberto: os clipes das cenas à esquerda, o player no centro e, embaixo, a linha do tempo com as legendas, as cenas e a narração." width="1600" height="1000" loading="lazy" decoding="async" />
             </a>
             <figcaption><strong>Ajuste no editor.</strong> As cenas, a narração e as legendas na linha do tempo, para o acabamento.</figcaption>
           </figure>
           <figure class="inside-shot fade-up" style="--ar: 1.98">
             <a class="inside-frame" href="/assets/img/por-dentro-video.webp" target="_blank" rel="noopener">
-              <span class="inside-bar" aria-hidden="true"><span class="titlebar-dot td-red"></span><span class="titlebar-dot td-amber"></span><span class="titlebar-dot td-green"></span><span class="titlebar-name">veloxvid — produções</span></span>
+              <span class="inside-bar" aria-hidden="true"><svg class="titlebar-mark" width="12" height="14" aria-hidden="true"><use href="#vv-mark"/></svg><span class="titlebar-name">veloxvid — produções</span></span>
               <img src="/assets/img/por-dentro-video.webp" alt="Vídeo pronto no VeloxVid: o player com “A história do café” e os botões Trocar cenas, Tags e descrição, Trocar cor e fontes, Peças, Editar no editor e Exportar." width="1374" height="694" loading="lazy" decoding="async" />
             </a>
             <figcaption><strong>O vídeo pronto.</strong> Assista, troque cenas, ajuste a cor e as fontes, gere tags e descrição ou exporte de novo.</figcaption>
@@ -466,22 +531,22 @@
 
       <div class="features-grid tools">
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">🎙</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></div>
           <h3 class="feat-title">Transcrição</h3>
           <p class="feat-desc">Áudio e vídeo viram texto no seu computador, sem enviar o arquivo.</p>
         </article>
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">📝</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg></div>
           <h3 class="feat-title">Roteiro</h3>
           <p class="feat-desc">Do tema ao texto da narração, pelo seu ChatGPT ou Claude. O prompt é seu: você edita.</p>
         </article>
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">🎬</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-clapperboard"/></svg></div>
           <h3 class="feat-title">Cenas</h3>
           <p class="feat-desc">A transcrição vira um prompt de imagem ou vídeo para cada cena.</p>
         </article>
         <article class="feature-card fade-up">
-          <div class="feat-icon" aria-hidden="true">🖼</div>
+          <div class="feat-icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg></div>
           <h3 class="feat-title">Thumbnail</h3>
           <p class="feat-desc">A capa do vídeo em 16:9, pronta em 1280×720, pelo seu ChatGPT.</p>
         </article>
@@ -499,15 +564,15 @@
           <p class="section-sub">O VeloxVid não tem servidor no meio do seu conteúdo: roteiro, narração e imagens vão do seu PC direto para os serviços que você escolheu. Você paga cada serviço pelo preço dele, sem margem nossa.</p>
           <ul class="privacy-list">
             <li class="privacy-item">
-              <span class="check" aria-hidden="true">✓</span>
+              <span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
               Suas chaves ficam cifradas no seu computador
             </li>
             <li class="privacy-item">
-              <span class="check" aria-hidden="true">✓</span>
+              <span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
               O vídeo pronto fica numa pasta do seu PC
             </li>
             <li class="privacy-item">
-              <span class="check" aria-hidden="true">✓</span>
+              <span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
               A transcrição roda no seu computador, sem enviar o áudio
             </li>
           </ul>
@@ -519,7 +584,7 @@
             <tr>
               <td></td>
               <th scope="col">Plataformas online de vídeo</th>
-              <th scope="col" class="win">Velox<span>Vid</span></th>
+              <th scope="col" class="win">VeloxVid</th>
             </tr>
           </thead>
           <tbody>
@@ -607,7 +672,7 @@
             <h3 class="req-cost-name">Serviços de IA <span class="req-cost-tag muted">para cada provedor</span></h3>
             <p>Pagos por você, direto a cada um, pelo preço de cada um. O VeloxVid não cobra nada sobre eles.</p>
           </div>
-          <p class="req-aside-note"><span class="check" aria-hidden="true">✓</span>O custo é calculado de acordo com cada produção. O VeloxVid mostra quanto cada vídeo gastou, serviço por serviço.</p>
+          <p class="req-aside-note"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>O custo é calculado de acordo com cada produção. O VeloxVid mostra quanto cada vídeo gastou, serviço por serviço.</p>
         </aside>
       </div>
     </div>
@@ -662,14 +727,14 @@
       <div class="pricing-features-shared fade-up">
         <div class="shared-features-label">Incluso em todos os planos</div>
         <ul class="shared-features-grid">
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">🎬</span>Produção automática, do roteiro ao vídeo montado</li>
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">🎨</span>17 estilos, com peças gráficas e trilhas</li>
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">✏️</span>Cenas desenhadas, em qualquer estilo</li>
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">✂️</span>Editor de vídeo e busca de vídeos</li>
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">🎙</span>Transcrição no seu computador</li>
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">📝</span>Roteiro e Cenas com o seu ChatGPT ou Claude; Thumbnail com o seu ChatGPT</li>
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">💻</span>Até 3 computadores por conta</li>
-          <li class="shared-feat"><span class="sf-icon" aria-hidden="true">🔄</span>Atualização automática</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-clapperboard"/></svg>Produção automática, do roteiro ao vídeo montado</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg>17 estilos, com peças gráficas e trilhas</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-pen-tool"/></svg>Cenas desenhadas, em qualquer estilo</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg>Editor de vídeo e busca de vídeos</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Transcrição no seu computador</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Roteiro e Cenas com o seu ChatGPT ou Claude; Thumbnail com o seu ChatGPT</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg>Até 3 computadores por conta</li>
+          <li class="shared-feat"><svg class="icon" aria-hidden="true"><use href="#i-refresh-cw"/></svg>Atualização automática</li>
         </ul>
       </div>
 
@@ -708,7 +773,7 @@
 
         <!-- Anual -->
         <div class="pricing-card featured fade-up">
-          <div class="pricing-badge best">⭐ Melhor valor</div>
+          <div class="pricing-badge best">Melhor valor</div>
           <h3 class="plan-name">Anual</h3>
           <div class="plan-cycle">COBRANÇA ANUAL</div>
           <div class="plan-price">
@@ -718,7 +783,7 @@
               <span class="period">/mês</span>
             </div>
           </div>
-          <div class="plan-total">R$ 2.988,00 cobrado anualmente · <span style="color:var(--green)">-17%</span></div>
+          <div class="plan-total">R$ 2.988,00 cobrado anualmente · <span class="plan-save">-17%</span></div>
           <button type="button" data-checkout="anual" class="btn-plan primary">Assinar agora</button>
         </div>
 
@@ -903,7 +968,7 @@
   <footer>
     <div class="container">
       <div class="footer-inner">
-        <a href="#" class="footer-logo">Velox<span>Vid</span></a>
+        <a href="#" class="footer-logo" aria-label="VeloxVid, início"><svg class="vv-logo" width="112" height="18" role="img" aria-label="VeloxVid"><use href="#vv-logo"/></svg></a>
         <ul class="footer-links">
           <li><a href="/planos">Planos</a></li>
           <li><a href="/termos">Termos de Uso</a></li>

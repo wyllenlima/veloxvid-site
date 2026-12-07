@@ -7,55 +7,44 @@
   <meta name="description" content="Gerencie sua conta e assinatura VeloxVid." />
   <meta name="robots" content="noindex" />
   <link rel="canonical" href="https://veloxvid.com/conta" />
-  <meta name="theme-color" content="#0e1117" />
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/assets/img/icon-192.png" type="image/png" sizes="192x192" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="stylesheet" href="/assets/tokens.css" />
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-    :root {
-      --bg:         #0e1117;
-      --bg-card:    #14171f;
-      --bg-card2:   #1a1d27;
-      --border:     rgba(255,255,255,0.07);
-      --border-mid: rgba(255,255,255,0.12);
-      --txt:        #ffffff;
-      --txt-2:      rgba(255,255,255,0.5);
-      --txt-3:      rgba(255,255,255,0.28);
-      --blue:       #4A9EFF;
-      --blue-dim:   rgba(74,158,255,0.15);
-      --blue-glow:  rgba(74,158,255,0.35);
-      --green:      #4CAF50;
-      --red:        #FF5A5A;
-      --radius:     12px;
-    }
-
     html { scroll-behavior: smooth; }
 
     body {
-      background: var(--bg);
-      color: var(--txt);
-      font-family: 'DM Sans', sans-serif;
+      background: var(--vv-superficie-0);
+      color: var(--vv-texto-1);
+      font-family: var(--vv-fonte-corpo);
       font-size: 16px;
       line-height: 1.6;
       min-height: 100vh;
     }
 
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
-      opacity: 0.025;
-      pointer-events: none;
-      z-index: 9999;
+    /* Ícones de linha (Lucide) e logo: desenhos no <svg class="vv-sprite"> do começo da página */
+    .vv-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .icon {
+      width: 20px; height: 20px;
+      flex-shrink: 0;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
+    .vv-logo { display: block; }
+    :focus-visible { outline: 2px solid var(--vv-destaque-linha); outline-offset: 2px; }
 
     h1, h2, h3 {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: var(--vv-fonte-titulo);
       line-height: 1.08;
       letter-spacing: -0.03em;
     }
@@ -67,28 +56,20 @@
       position: fixed;
       top: 0; left: 0; right: 0;
       z-index: 100;
-      background: rgba(14,17,23,0.9);
+      background: rgba(10,10,10,0.9);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--vv-borda);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-    .nav-logo {
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 800; font-size: 1.25rem;
-      color: var(--txt); text-decoration: none;
-      letter-spacing: -0.03em;
-      display: flex; align-items: center;
-    }
-    .nav-logo img { width: 28px; height: 28px; object-fit: contain; margin-right: 8px; }
-    .nav-logo span { color: var(--blue); }
+    .nav-logo { display: flex; align-items: center; color: var(--vv-texto-1); text-decoration: none; }
     .nav-right { display: flex; align-items: center; gap: 20px; }
     .nav-link {
-      color: var(--txt-2); text-decoration: none;
+      color: var(--vv-texto-2); text-decoration: none;
       font-size: 0.875rem; font-weight: 500;
-      transition: color 0.2s;
+      transition: color var(--vv-movimento-base);
     }
-    .nav-link:hover { color: var(--txt); }
+    .nav-link:hover { color: var(--vv-texto-1); }
 
     /* ─── Main ─── */
     main {
@@ -106,21 +87,21 @@
       display: none;
       align-items: flex-start;
       gap: 12px;
-      background: rgba(76,175,80,0.10);
-      border: 1px solid rgba(76,175,80,0.30);
-      border-radius: var(--radius);
+      background: var(--vv-superficie-2);
+      border: 1px solid var(--vv-destaque-borda);
+      border-radius: var(--vv-raio-medio);
       padding: 16px 18px;
       margin-bottom: 20px;
     }
-    .success-banner .sb-icon { font-size: 1.25rem; line-height: 1; flex-shrink: 0; margin-top: 2px; }
-    .success-banner p { color: #6FCF7A; font-size: 0.875rem; }
+    .success-banner .icon { color: var(--vv-ok); margin-top: 1px; }
+    .success-banner p { color: var(--vv-texto-1); font-size: 0.875rem; }
     .success-banner strong { font-weight: 600; }
 
     /* ─── Card ─── */
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
+      background: var(--vv-superficie-1);
+      border: 1px solid var(--vv-borda);
+      border-radius: var(--vv-raio-grande);
       padding: 36px 36px 32px;
     }
 
@@ -136,8 +117,8 @@
     }
     .spinner {
       width: 34px; height: 34px;
-      border: 3px solid var(--border-mid);
-      border-top-color: var(--blue);
+      border: 3px solid var(--vv-borda-forte);
+      border-top-color: var(--vv-destaque-linha);
       border-radius: 50%;
       animation: spin 0.75s linear infinite;
     }
@@ -145,81 +126,84 @@
 
     /* ─── Form typography ─── */
     .view-title { font-size: 1.55rem; font-weight: 800; margin-bottom: 4px; }
-    .view-sub { color: var(--txt-2); font-size: 0.88rem; font-weight: 300; margin-bottom: 28px; }
+    .view-sub { color: var(--vv-texto-2); font-size: 0.88rem; font-weight: 300; margin-bottom: 28px; }
 
     /* ─── Form controls ─── */
     .form-group { margin-bottom: 14px; }
-    .form-label { display: block; font-size: 0.78rem; font-weight: 500; color: var(--txt-2); margin-bottom: 6px; }
+    .form-label { display: block; font-size: 0.78rem; font-weight: 500; color: var(--vv-texto-2); margin-bottom: 6px; }
     .form-input {
       width: 100%;
-      background: var(--bg-card2);
-      border: 1px solid var(--border-mid);
-      border-radius: var(--radius);
+      background: var(--vv-superficie-2);
+      border: 1px solid var(--vv-borda-forte);
+      border-radius: var(--vv-raio-medio);
       padding: 11px 14px;
-      color: var(--txt);
+      color: var(--vv-texto-1);
       font-size: 0.9rem;
-      font-family: 'DM Sans', sans-serif;
-      outline: none;
-      transition: border-color 0.2s, box-shadow 0.2s;
+      font-family: var(--vv-fonte-corpo);
+      transition: border-color var(--vv-movimento-base);
     }
     .form-input:focus {
-      border-color: var(--blue);
-      box-shadow: 0 0 0 3px var(--blue-dim);
+      border-color: var(--vv-destaque-linha);
+      outline: 2px solid var(--vv-destaque-linha);
+      outline-offset: 2px;
     }
 
     /* ─── Buttons ─── */
     .btn-primary {
       display: block; width: 100%;
-      background: var(--blue); color: #fff;
-      border: none; border-radius: var(--radius);
+      background: var(--vv-destaque); color: var(--vv-on-destaque);
+      border: none; border-radius: var(--vv-raio-medio);
       padding: 12px;
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 700; font-size: 0.95rem;
+      font-family: var(--vv-fonte-corpo);
+      font-weight: 500; font-size: 0.95rem;
       cursor: pointer;
-      transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+      text-align: center; text-decoration: none;
+      transition: background var(--vv-movimento-base), transform var(--vv-movimento-base);
       margin-top: 6px;
     }
     .btn-primary:hover:not(:disabled) {
+      background: var(--vv-destaque-hover);
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px var(--blue-glow);
     }
+    .btn-primary:active:not(:disabled) { background: var(--vv-destaque-pressionado); }
     .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
 
     .btn-ghost {
       display: block; width: 100%;
-      background: transparent; color: var(--txt-2);
-      border: 1px solid var(--border-mid);
-      border-radius: var(--radius);
+      background: transparent; color: var(--vv-texto-1);
+      border: 1px solid var(--vv-borda-forte);
+      border-radius: var(--vv-raio-medio);
       padding: 11px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--vv-fonte-corpo);
       font-weight: 500; font-size: 0.875rem;
       cursor: pointer;
-      transition: border-color 0.2s, color 0.2s;
+      transition: border-color var(--vv-movimento-base), color var(--vv-movimento-base);
       margin-top: 8px;
       text-align: center; text-decoration: none;
     }
-    .btn-ghost:hover { border-color: rgba(255,255,255,0.25); color: var(--txt); }
+    .btn-ghost:hover { border-color: var(--vv-texto-3); }
+    .btn-ghost:disabled { opacity: 0.6; cursor: not-allowed; }
 
     /* ─── Alerts ─── */
     .alert {
       padding: 11px 14px;
-      border-radius: var(--radius);
+      border-radius: var(--vv-raio-medio);
       font-size: 0.84rem;
       margin-bottom: 18px;
       display: none;
     }
     .alert.show { display: block; }
-    .alert-error   { background: rgba(255,90,90,0.10);  border: 1px solid rgba(255,90,90,0.30);  color: #FF8585; }
-    .alert-success { background: rgba(76,175,80,0.10);  border: 1px solid rgba(76,175,80,0.30);  color: #6FCF7A; }
+    .alert-error   { background: var(--vv-erro-fundo);     border: 1px solid var(--vv-erro-borda);     color: var(--vv-texto-erro); }
+    .alert-success { background: var(--vv-destaque-fundo); border: 1px solid var(--vv-destaque-borda); color: var(--vv-texto-ok); }
 
     /* ─── Links inside forms ─── */
     .link-btn {
       background: none; border: none; padding: 0;
-      color: var(--blue); font-size: 0.83rem;
+      color: var(--vv-texto-destaque); font-size: 0.83rem;
       cursor: pointer;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--vv-fonte-corpo);
       text-decoration: underline;
-      transition: opacity 0.2s;
+      transition: opacity var(--vv-movimento-base);
     }
     .link-btn:hover { opacity: 0.8; }
 
@@ -227,75 +211,76 @@
       text-align: center;
       margin-top: 18px;
       font-size: 0.83rem;
-      color: var(--txt-3);
+      color: var(--vv-texto-3);
     }
     .form-footer button, .form-footer a {
-      color: var(--blue); background: none; border: none;
+      color: var(--vv-texto-destaque); background: none; border: none;
       cursor: pointer; font-size: 0.83rem;
       text-decoration: underline;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--vv-fonte-corpo);
     }
 
     /* ─── Dashboard ─── */
     .profile-header {
       display: flex; align-items: center; gap: 14px;
       margin-bottom: 24px; padding-bottom: 22px;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--vv-borda);
     }
     .avatar {
       width: 50px; height: 50px;
-      background: var(--blue-dim);
-      border: 1px solid rgba(74,158,255,0.3);
+      background: var(--vv-destaque-fundo);
+      border: 1px solid var(--vv-destaque-borda);
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: var(--vv-fonte-titulo);
       font-weight: 700; font-size: 1.25rem;
-      color: var(--blue); flex-shrink: 0;
+      color: var(--vv-texto-destaque); flex-shrink: 0;
     }
-    .profile-name { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1.05rem; margin-bottom: 2px; }
-    .profile-email { font-size: 0.8rem; color: var(--txt-3); }
+    .profile-name { font-family: var(--vv-fonte-titulo); font-weight: 700; font-size: 1.05rem; margin-bottom: 2px; }
+    .profile-email { font-size: 0.8rem; color: var(--vv-texto-3); }
 
     .info-card {
-      background: var(--bg-card2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
+      background: var(--vv-superficie-2);
+      border: 1px solid var(--vv-borda);
+      border-radius: var(--vv-raio-medio);
       padding: 16px 18px;
       margin-bottom: 10px;
     }
     .info-label {
-      font-size: 0.68rem; color: var(--txt-3);
-      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem; color: var(--vv-texto-3);
+      font-family: var(--vv-fonte-mono);
       letter-spacing: 0.06em; margin-bottom: 6px;
     }
     .info-value { font-weight: 500; font-size: 0.92rem; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
     .badge-plan {
       display: inline-flex; align-items: center;
-      background: var(--blue-dim);
-      border: 1px solid rgba(74,158,255,0.3);
-      color: var(--blue);
-      font-family: 'JetBrains Mono', monospace;
+      background: var(--vv-destaque-fundo);
+      border: 1px solid var(--vv-destaque-borda);
+      color: var(--vv-texto-destaque);
+      font-family: var(--vv-fonte-mono);
       font-size: 0.68rem; font-weight: 500;
-      padding: 3px 10px; border-radius: 100px;
+      padding: 3px 10px; border-radius: var(--vv-raio-pilula);
       letter-spacing: 0.04em;
     }
     .badge-active {
       display: inline-flex; align-items: center; gap: 6px;
-      background: rgba(76,175,80,0.10);
-      border: 1px solid rgba(76,175,80,0.25);
-      color: var(--green);
-      font-family: 'JetBrains Mono', monospace;
+      background: var(--vv-destaque-fundo);
+      border: 1px solid var(--vv-destaque-borda);
+      color: var(--vv-texto-ok);
+      font-family: var(--vv-fonte-mono);
       font-size: 0.68rem; font-weight: 500;
-      padding: 3px 10px; border-radius: 100px;
+      padding: 3px 10px; border-radius: var(--vv-raio-pilula);
     }
     .badge-active .dot {
       width: 6px; height: 6px;
-      background: var(--green); border-radius: 50%;
-      animation: pulse 2s ease-in-out infinite;
+      background: var(--vv-ok); border-radius: 50%;
+      animation: pulse var(--vv-movimento-pulso-robo) ease-in-out infinite;
     }
+    /* O pulso do ponto de status: só opacidade, sem halo */
     @keyframes pulse {
-      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(76,175,80,0.4); }
-      50% { opacity: 0.7; box-shadow: 0 0 0 4px rgba(76,175,80,0); }
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
     }
 
     .dashboard-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 20px; }
@@ -308,11 +293,11 @@
       margin: 10px 0 4px;
     }
     .form-check input[type="checkbox"] {
-      width: 16px; height: 16px; accent-color: var(--blue);
+      width: 16px; height: 16px; accent-color: var(--vv-destaque);
       cursor: pointer; flex-shrink: 0;
     }
     .form-check label {
-      font-size: 0.83rem; color: var(--txt-2);
+      font-size: 0.83rem; color: var(--vv-texto-2);
       cursor: pointer; user-select: none;
     }
 
@@ -322,21 +307,22 @@
     .pw-eye {
       position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
       background: none; border: none; cursor: pointer;
-      color: var(--txt-3); padding: 4px; line-height: 0;
-      transition: color 0.2s;
+      color: var(--vv-texto-3); padding: 4px; line-height: 0;
+      transition: color var(--vv-movimento-base);
     }
-    .pw-eye:hover { color: var(--txt-2); }
+    .pw-eye:hover { color: var(--vv-texto-2); }
 
     /* ─── Change password ─── */
-    .change-pw-wrap { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 14px; }
+    .change-pw-wrap { margin-top: 16px; border-top: 1px solid var(--vv-borda); padding-top: 14px; }
     .change-pw-toggle {
       display: flex; align-items: center; justify-content: space-between;
       width: 100%; background: none; border: none; padding: 0;
-      color: var(--txt-2); font-size: 0.85rem; font-weight: 500;
-      cursor: pointer; font-family: 'DM Sans', sans-serif;
-      transition: color 0.2s;
+      color: var(--vv-texto-2); font-size: 0.85rem; font-weight: 500;
+      cursor: pointer; font-family: var(--vv-fonte-corpo);
+      transition: color var(--vv-movimento-base);
     }
-    .change-pw-toggle:hover { color: var(--txt); }
+    .change-pw-toggle:hover { color: var(--vv-texto-1); }
+    .change-pw-toggle .icon { width: 16px; height: 16px; transition: transform var(--vv-movimento-base); }
 
     /* ─── Responsive ─── */
     @media (max-width: 480px) {
@@ -347,12 +333,18 @@
 </head>
 <body>
 
+  <!-- Desenhos da marca e ícones de linha (Lucide, licença ISC), usados na página com <use> -->
+  <svg class="vv-sprite" aria-hidden="true" focusable="false">
+    <symbol id="vv-logo" viewBox="0 0 5122 825"><g style="fill:var(--vv-destaque)"><path d="M0.00 0.00 L0.00 825.00 L42.11 800.94 L212.05 121.17 Z"/><path d="M174.45 725.31 L318.83 642.81 L419.59 239.77 L311.31 177.89 Z"/><path d="M451.17 567.19 L721.88 412.50 L518.85 296.48 Z"/></g><path style="fill:var(--vv-texto-1)" transform="translate(919.88 82.50)" d="M212.0 660 4.0 0H180.0L316.0 526H319.0L452.0 0H628.0L420.0 660Z M642.0 660V0H804.0V660ZM763.0 660V525H1114.0V660ZM763.0 388V267H1068.0V388ZM763.0 135V0H1114.0V135Z M1152.0 660V0H1314.0V660ZM1180.0 660V522H1565.0V660Z M1870.0 674Q1800.0 674 1744.0 652.0Q1688.0 630 1649.0 587.0Q1610.0 544 1589.5 480.0Q1569.0 416 1569.0 333Q1569.0 215 1607.5 138.5Q1646.0 62 1715.5 24.0Q1785.0 -14 1876.0 -14Q1946.0 -14 2001.5 7.5Q2057.0 29 2096.0 72.0Q2135.0 115 2155.5 179.5Q2176.0 244 2176.0 329Q2176.0 415 2154.5 480.0Q2133.0 545 2092.5 588.0Q2052.0 631 1995.5 652.5Q1939.0 674 1870.0 674ZM1876.0 541Q1921.0 541 1950.5 518.5Q1980.0 496 1994.5 450.5Q2009.0 405 2009.0 336Q2009.0 263 1993.5 215.0Q1978.0 167 1947.5 142.5Q1917.0 118 1871.0 118Q1827.0 118 1797.0 141.5Q1767.0 165 1752.0 212.0Q1737.0 259 1737.0 329Q1737.0 382 1745.5 422.0Q1754.0 462 1771.5 488.5Q1789.0 515 1815.0 528.0Q1841.0 541 1876.0 541Z M2184.0 660 2377.0 333 2184.0 0H2376.0L2482.0 247H2484.0L2587.0 0H2784.0L2592.0 331L2785.0 660H2587.0L2485.0 407H2483.0L2376.0 660Z M2978.0 660 2770.0 0H2946.0L3082.0 526H3085.0L3218.0 0H3394.0L3186.0 660Z M3408.0 660V0H3571.0V660Z M3695.0 660V525H3866.0Q3904.0 525 3936.5 509.0Q3969.0 493 3989.0 451.5Q4009.0 410 4009.0 332Q4009.0 276 3998.0 238.0Q3987.0 200 3966.5 177.5Q3946.0 155 3916.5 145.0Q3887.0 135 3849.0 135H3695.0V0H3842.0Q3959.0 0 4033.0 39.0Q4107.0 78 4142.0 150.5Q4177.0 223 4177.0 324Q4177.0 402 4159.5 459.0Q4142.0 516 4111.0 555.0Q4080.0 594 4041.0 617.0Q4002.0 640 3958.0 650.0Q3914.0 660 3871.0 660ZM3621.0 660V0H3783.0V660Z"/></symbol>
+    <symbol id="vv-mark" viewBox="0 0 722 825"><g style="fill:var(--vv-destaque)"><path d="M0.00 0.00 L0.00 825.00 L42.11 800.94 L212.05 121.17 Z"/><path d="M174.45 725.31 L318.83 642.81 L419.59 239.77 L311.31 177.89 Z"/><path d="M451.17 567.19 L721.88 412.50 L518.85 296.48 Z"/></g></symbol>
+    <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  </svg>
+
   <nav>
     <div class="container">
       <div class="nav-inner">
-        <a href="/" class="nav-logo">
-          <img src="/assets/img/logo-64.png" alt="" width="28" height="28" />Velox<span>Vid</span>
-        </a>
+        <a href="/" class="nav-logo" aria-label="VeloxVid, início"><svg class="vv-logo" width="137" height="22" role="img" aria-label="VeloxVid"><use href="#vv-logo"/></svg></a>
         <div class="nav-right">
           <a href="/" class="nav-link">← Voltar</a>
           <a href="https://github.com/wyllenlima/VeloxVid-releases/releases" data-download class="nav-link">Baixar app</a>
@@ -366,7 +358,7 @@
 
       <!-- Banner: após checkout bem-sucedido -->
       <div class="success-banner" id="successBanner">
-        <div class="sb-icon">🎉</div>
+        <svg class="icon" aria-hidden="true"><use href="#i-circle-check"/></svg>
         <p>
           <strong>Pagamento confirmado!</strong><br>
           Sua conta foi criada. Faça login abaixo para acessar sua área de assinante.
@@ -378,7 +370,7 @@
         <div class="card">
           <div class="spinner-wrap">
             <div class="spinner"></div>
-            <p style="color:var(--txt-3);font-size:0.84rem">Verificando sessão...</p>
+            <p style="color:var(--vv-texto-3);font-size:0.84rem">Verificando sessão...</p>
           </div>
         </div>
       </div>
@@ -403,7 +395,7 @@
                 <input class="form-input" type="password" id="loginPassword"
                   placeholder="••••••••" required autocomplete="current-password" />
                 <button type="button" class="pw-eye" onclick="togglePw('loginPassword',this)" tabindex="-1">
-                  <svg id="loginPassword-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  <svg id="loginPassword-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                 </button>
               </div>
             </div>
@@ -463,7 +455,7 @@
                 <input class="form-input" type="password" id="resetPassword"
                   placeholder="••••••••" required minlength="6" autocomplete="new-password" />
                 <button type="button" class="pw-eye" onclick="togglePw('resetPassword',this)" tabindex="-1">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                 </button>
               </div>
             </div>
@@ -473,7 +465,7 @@
                 <input class="form-input" type="password" id="resetPasswordConfirm"
                   placeholder="••••••••" required minlength="6" autocomplete="new-password" />
                 <button type="button" class="pw-eye" onclick="togglePw('resetPasswordConfirm',this)" tabindex="-1">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                 </button>
               </div>
             </div>
@@ -518,8 +510,8 @@
               <a href="https://github.com/wyllenlima/VeloxVid-releases/releases" data-download class="btn-primary">
                 ↓ Baixar VeloxVid
               </a>
-              <button class="btn-primary" id="openAppBtn" onclick="openInApp()">
-                ▶ Abrir VeloxVid
+              <button class="btn-ghost" id="openAppBtn" onclick="openInApp()">
+                Abrir VeloxVid
               </button>
             </div>
             <button class="btn-ghost" id="portalBtn" onclick="goToPortal()">
@@ -531,7 +523,7 @@
           <div class="change-pw-wrap">
             <button class="change-pw-toggle" onclick="toggleChangePw()">
               <span>Alterar senha</span>
-              <span id="cpwArrow" style="transition:transform 0.2s">▸</span>
+              <svg id="cpwArrow" class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
             </button>
             <div id="changePwForm" style="display:none;margin-top:12px">
               <div class="alert alert-error"   id="cpwError"></div>
@@ -541,7 +533,7 @@
                 <div class="pw-wrap">
                   <input class="form-input" type="password" id="cpwCurrent" placeholder="••••••••" />
                   <button type="button" class="pw-eye" onclick="togglePw('cpwCurrent',this)" tabindex="-1">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                   </button>
                 </div>
               </div>
@@ -550,7 +542,7 @@
                 <div class="pw-wrap">
                   <input class="form-input" type="password" id="cpwNew" placeholder="••••••••" minlength="6" />
                   <button type="button" class="pw-eye" onclick="togglePw('cpwNew',this)" tabindex="-1">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                   </button>
                 </div>
               </div>
@@ -559,7 +551,7 @@
                 <div class="pw-wrap">
                   <input class="form-input" type="password" id="cpwConfirm" placeholder="••••••••" minlength="6" />
                   <button type="button" class="pw-eye" onclick="togglePw('cpwConfirm',this)" tabindex="-1">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                   </button>
                 </div>
               </div>
@@ -596,8 +588,8 @@
     }
 
     // ─── Mostrar/esconder senha ───────────────────────────────
-    const eyeOn  = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`;
-    const eyeOff = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`;
+    const eyeOn  = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`;
+    const eyeOff = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>`;
     function togglePw(id, btn) {
       const input = document.getElementById(id);
       const show = input.type === 'password';
@@ -799,13 +791,13 @@
           window.location.href = `veloxvid://auth?magic=${data.magic_token}`;
           setTimeout(() => {
             btn.disabled    = false;
-            btn.textContent = '▶ Abrir VeloxVid';
+            btn.textContent = 'Abrir VeloxVid';
           }, 3000);
           return;
         }
       } catch {}
       btn.disabled    = false;
-      btn.textContent = '▶ Abrir VeloxVid';
+      btn.textContent = 'Abrir VeloxVid';
     }
 
     async function goToPortal() {

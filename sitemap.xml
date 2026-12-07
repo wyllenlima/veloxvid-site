@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://veloxvid.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://veloxvid.com/assets/img/por-dentro-produzir.webp</image:loc></image:image>
+    <image:image><image:loc>https://veloxvid.com/assets/img/por-dentro-editor.webp</image:loc></image:image>
+    <image:image><image:loc>https://veloxvid.com/assets/img/por-dentro-video.webp</image:loc></image:image>
+    <image:image><image:loc>https://veloxvid.com/assets/img/og-cover-v2.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://veloxvid.com/planos</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://veloxvid.com/termos</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://veloxvid.com/privacidade</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

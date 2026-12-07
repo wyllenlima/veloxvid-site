@@ -1,6 +1,8 @@
 # VeloxVid — Design Brief · Landing Page
 
-> **Nota (22/11/2026):** a parte visual deste documento (seções 3, 4 e 5) continua valendo e é a referência de identidade do site.
+> **Nota (07/12/2026):** a identidade visual do site é a da marca **"Play veloz"**. As seções 3, 4 e 5 abaixo resumem a marca;
+> a referência completa é `design/marca/BRAND-SITE.md`, e os valores estão em `assets/tokens.css` (variáveis `--vv-*`).
+> A identidade anterior (azul `Velox`+`Vid`, glow, degradê, grain) saiu do site em 07/12/2026; os arquivos antigos estão em `design/marca-antiga/`.
 > O produto, as seções da página e o texto (seções 1, 2, 6 e 7) estão superados: o conteúdo atual é o de `REVISAO-SITE-SEO-2026-11-22.md`.
 
 ---
@@ -34,68 +36,81 @@ Monetizado por assinatura mensal (plano Free + Pro).
 ## 3. Direção estética — OBRIGATÓRIO SEGUIR
 
 ### Estilo geral
-> **"Precision Dark"** — a estética de uma ferramenta profissional de alto desempenho.
-> Pense em telemetria de Fórmula 1 misturada com a sofisticação de linear.app.
-> Cada pixel tem propósito. Zero decoração gratuita.
+> **"Play veloz"** — um play cortado em três fatias. Cada fatia é uma cena; juntas, o vídeo.
+> Os cortes inclinam para a frente: velocidade.
+> Preto, osso e um único destaque, o volt. Tudo chapado. Cada pixel tem propósito.
 
 ### O que torna INESQUECÍVEL
 O visitante deve sentir que está olhando para **uma ferramenta séria, rápida e confiável** —
 não mais um app genérico de IA. A sensação é de **controle e velocidade**.
+O volt aparece pouco, e por isso pesa: no botão principal de cada seção, no destaque do título, no que está "ok".
 
-### Referências visuais (inspiração, não cópia)
-- **linear.app** — dark minimalista, animações sutis, tipografia forte
-- **vercel.com** — hierarquia tipográfica perfeita, espaço negativo generoso
-- **raycast.com** — produto desktop, landing que vende experiência
-- **screen.studio** — mockup de app como elemento central do hero
+### Regras que não podem ser quebradas
+1. **Sempre os tokens** (`--vv-*`, de `assets/tokens.css`). Nada de cor escrita direto no código.
+2. **Texto sobre volt é preto** (`--vv-on-destaque`). Nunca branco.
+3. **Chapado:** sem degradê, sem glow (`box-shadow` colorido), sem neon, sem grain.
+4. **"Ok" é volt** (`--vv-ok`). Erro é `--vv-erro`; alerta é `--vv-alerta` (âmbar).
+5. **Um botão principal (volt) por seção.** Os outros são secundários (transparentes, com borda).
+6. **Sem emoji.** Ícones de linha (Lucide), traço de 1,75 px, na cor do texto.
+7. **Destaque que não é fundo** (borda, anel, barra, ponto, foco) usa `--vv-destaque-linha`.
+
+Guia completo, com a tabela de tokens e os critérios de conferência: `design/marca/BRAND-SITE.md`.
 
 ---
 
 ## 4. Identidade visual
 
 ### Paleta de cores
+As quatro cores da marca. No código entram só pelos tokens.
 ```
-Fundo principal:   #0e1117   → quase preto, não puro preto
-Fundo card:        #14171f   → levemente mais claro
-Fundo card hover:  #1a1d27
-Borda sutil:       rgba(255,255,255,0.07)
-Borda média:       rgba(255,255,255,0.12)
-Texto primário:    #ffffff
-Texto secundário:  rgba(255,255,255,0.50)
-Texto terciário:   rgba(255,255,255,0.28)
-Azul elétrico:     #4A9EFF   → COR PRINCIPAL, use com parcimônia
-Azul dim:          rgba(74,158,255,0.15)
-Azul glow:         rgba(74,158,255,0.35)
-Verde sucesso:     #4CAF50
-Vermelho erro:     #FF5A5A
+Volt     #C8FF3D   → destaque; usar pouco               --vv-destaque
+Preto    #0A0A0A   → fundo da página                    --vv-superficie-0
+Grafite  #1C1C1C   → superfícies elevadas               --vv-superficie-2
+Osso     #F5F5F0   → texto sobre escuro                 --vv-texto-1
 ```
+Os demais valores (superfícies, bordas, textos secundários, erro, alerta, raios, tempos de movimento)
+estão em `assets/tokens.css`. A cópia de origem é `design/marca/tokens.css`; se a marca mudar, troque as duas.
+
+### Logo
+- Símbolo volt (o play fatiado) + `VELOXVID` em osso, sobre fundo escuro. O "Vid" de outra cor não existe mais.
+- No site a logo é um SVG desenhado uma vez por página (`<symbol id="vv-logo">`) e usado com `<use>`.
+  Com até 24 px de altura usa-se a versão de cortes largos, que é a que está no site (22 px no topo, 18 px no rodapé).
+- O símbolo sozinho (`<symbol id="vv-mark">`) marca as barras de título das janelas desenhadas.
+- Arquivos de origem: `design/marca/logo/`. Ícones do site: `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`,
+  `assets/img/icon-192-v2.png`, `logo-v2.png`, `assets/img/og-cover-v2.jpg`.
+- Imagem nova entra com nome novo (`-v2`, `-v3`…): `/assets/img/` fica 30 dias no cache do visitante.
 
 ### Tipografia
 | Função | Fonte | Peso | Observação |
 |--------|-------|------|-----------|
 | Títulos / Display | **Bricolage Grotesque** | 700–800 | `letter-spacing: -0.03em` · editorial, forte |
-| Corpo / UI | **DM Sans** | 300–500 | `font-weight: 300` para parágrafos longos |
-| Código / Badges / Mono | **JetBrains Mono** | 400–500 | timestamps, labels técnicas, versão |
+| Corpo / UI | **DM Sans** | 300–500 | botões em 500 |
+| Rótulos / Selos / Mono | **JetBrains Mono** | 400–500 | rótulos, selos, valores, versão |
 
 > **Nunca usar:** Inter, Roboto, Arial, system-ui como fonte de títulos.
+> As fontes são servidas do próprio domínio (`assets/fonts/`), sem chamada externa.
 
 ### Tom de voz
 - Direto: "Crie mais." não "Aumente sua produtividade com soluções inovadoras"
 - Confiante: afirmações, não perguntas
-- Técnico quando necessário, humano no resto
+- Números concretos quando existirem
+- O Robô produz; não fala em primeira pessoa
 - Português BR coloquial mas profissional
 
 ---
 
 ## 5. Animações e microinterações
 
-- **Grain overlay sutil** (opacity 0.025) sobre o fundo — profundidade sem peso
-- **Fade-up com IntersectionObserver** em todas as seções ao entrar na viewport
-- **Hover em cards:** `translateY(-3px)` + border azul + glow `box-shadow`
-- **Waveform animado** no hero — barras com `scaleY` alternado, delays escalonados
-- **Pulse verde** no badge de status (indica "ativo/rodando")
-- **Nav glassmorphism** ao scrollar: `backdrop-filter: blur(20px)`
-- **FAQ accordion** com `max-height` transition suave
-- **Botões CTA:** `translateY(-2px)` + `box-shadow` azul no hover
+- **Transições curtas, de 120 a 200 ms** (`--vv-movimento-rapido`, `--vv-movimento-base`, `--vv-movimento-lento`), corte seco
+- **Fade-up com IntersectionObserver** nas seções ao entrar na tela (12 px, uma vez)
+- **Hover em cards:** `translateY(-2px)` + borda `--vv-destaque-borda`. Sem sombra colorida
+- **Hero em três atos** (roteiro, cenas, vídeo pronto), com a onda de narração em `scaleY`
+- **Só o ponto de status pulsa:** cor `--vv-ok`, 1,6 s, só opacidade (sem anel, sem brilho)
+- **Nav** ganha fundo e desfoque ao rolar: `backdrop-filter: blur(20px)`
+- **FAQ accordion** com transição de `max-height`
+- **Botão principal:** volt com texto preto; no hover, `--vv-destaque-hover`. Sem sombra
+- **Foco pelo teclado:** contorno de 2 px em `--vv-destaque-linha`
+- Com "reduzir movimento" ligado no sistema, as animações param
 - Sem animações excessivas — cada movimento tem significado
 
 ---
@@ -103,9 +118,9 @@ Vermelho erro:     #FF5A5A
 ## 6. Estrutura da página (9 seções)
 
 ### [1] NAV
-- Logo: `Velox` branco + `Vid` azul (#4A9EFF)
+- Logo: símbolo volt + `VELOXVID` em osso (ver seção 4)
 - Links: Ferramentas · Como funciona · Planos · FAQ
-- CTA: "Baixar grátis" (botão azul sólido)
+- CTA: botão principal (volt, texto preto)
 - Fixo no topo, glassmorphism ao scroll
 
 ### [2] HERO
@@ -116,7 +131,7 @@ Vermelho erro:     #FF5A5A
 - **Badge animado:** `● WINDOWS · IA LOCAL · SEM ENVIO DE DADOS`
 - **Visual direito:** mockup de janela do app estilo macOS/Windows com waveform animado e transcrição em tempo real
 - **Nota:** `Windows 10/11 · 64-bit · v1.0.29`
-- Radial gradient azul sutil atrás do mockup
+- Fundo chapado atrás do mockup (o degradê radial azul saiu com a marca nova)
 
 ### [3] TRUST BAR
 - Barra fina entre hero e features
@@ -127,7 +142,7 @@ Vermelho erro:     #FF5A5A
 - Label: `// ferramentas`
 - Título: "Tudo que você precisa, em um só lugar"
 - Grid 3 colunas com 5 cards (o 4º ocupa 2 colunas)
-- Cada card: ícone emoji + título bold + descrição 2 linhas + tags monospace
+- Cada card: ícone de linha + título bold + descrição 2 linhas + tags monospace
 
 | # | Nome | Ícone | Tags |
 |---|------|-------|------|
@@ -140,14 +155,14 @@ Vermelho erro:     #FF5A5A
 ### [5] COMO FUNCIONA (Steps)
 - Label: `// como funciona`
 - Título: "Três passos. Conteúdo pronto."
-- 3 steps com número circulado em azul
+- 3 steps com número circulado
 - Linha horizontal conectando os números
 - 1. Instale o VeloxVid → 2. Importe áudio ou vídeo → 3. Deixe a IA trabalhar
 
 ### [6] PRIVACIDADE (IA Local)
 - Card largo, fundo ligeiramente diferente
-- Lado esquerdo: título + lista de 4 checks verdes
-- Lado direito: comparativo visual VeloxVid (LOCAL, dots verdes) vs Ferramentas na nuvem (CLOUD, dots apagados)
+- Lado esquerdo: título + lista de 4 checks (volt)
+- Lado direito: comparativo visual VeloxVid (LOCAL, pontos volt) vs Ferramentas na nuvem (CLOUD, dots apagados)
 - Mensagem central: **"Seus dados ficam no seu computador."**
 
 ### [7] PLANOS (Pricing)
@@ -156,7 +171,7 @@ Vermelho erro:     #FF5A5A
 - 2 cards lado a lado, max-width 760px centralizado
 - **Free:** Grátis · Transcrição + Conversor JSON
 - **Pro:** R$ — /mês · Badge "Mais popular" · Todas as ferramentas + Suporte prioritário
-- CTA Free: "Baixar grátis" (outline) · CTA Pro: "Assinar agora" (azul sólido)
+- CTA Free: "Baixar grátis" (outline) · CTA Pro: "Assinar agora" (botão principal, volt)
 
 ### [8] FAQ (Acordeão)
 - 7 perguntas, abertura suave
@@ -169,7 +184,7 @@ Vermelho erro:     #FF5A5A
 7. Posso cancelar a assinatura a qualquer momento?
 
 ### [9] CTA FINAL
-- Fundo card com radial gradient azul central
+- Faixa chapada (`--vv-superficie-1`), sem degradê
 - Título: "Comece agora. É grátis."
 - CTA: "↓ Baixar VeloxVid Grátis" + "Ver plano Pro →"
 - Nota: `Windows 10/11 · 64-bit · v1.0.29 · Atualização automática incluída`
@@ -200,7 +215,7 @@ Vermelho erro:     #FF5A5A
 - [x] Copy das seções definido
 - [x] Link de download: `https://github.com/wyllenlima/VeloxVid-releases/releases/latest`
 - [x] Versão: `1.0.29`
-- [ ] Logo SVG (usar texto estilizado por enquanto: `Velox` + `Vid` em azul)
+- [x] Logo SVG e ícones da marca "Play veloz" (`design/marca/`)
 - [ ] Screenshot real do app (usar mockup coded)
 - [ ] Preço do plano Pro (usar `—` por enquanto)
 
@@ -210,8 +225,8 @@ Vermelho erro:     #FF5A5A
 
 - HTML + CSS + JS vanilla (sem framework de build)
 - Deploy via Cloudflare Workers (arquivo único `index.html`)
-- Fontes via Google Fonts
-- Sem dependências externas além das fontes
+- Fontes servidas do próprio domínio (`assets/fonts/`)
+- Sem dependências externas
 - Responsivo: mobile (360px+) · tablet (768px+) · desktop (1100px max-width)
-- `<meta name="theme-color" content="#0e1117">` obrigatório
+- `<meta name="theme-color" content="#0A0A0A">` obrigatório
 - Acessibilidade: contraste mínimo WCAG AA nos textos principais

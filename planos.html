@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Planos e preços — VeloxVid</title>
   <meta name="description" content="Planos do VeloxVid: mensal por R$ 299, trimestral por R$ 279/mês ou anual por R$ 249/mês. Tudo incluso nos três. Veja o que a assinatura cobre e o que é pago à parte." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://veloxvid.com/planos" />
-  <meta name="theme-color" content="#0e1117" />
+  <meta name="theme-color" content="#0A0A0A" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="VeloxVid" />
@@ -14,18 +15,24 @@
   <meta property="og:url" content="https://veloxvid.com/planos" />
   <meta property="og:title" content="Planos e preços — VeloxVid" />
   <meta property="og:description" content="Mensal, trimestral ou anual: os três planos dão acesso completo ao VeloxVid. Veja o que a assinatura cobre e o que é pago à parte." />
-  <meta property="og:image" content="https://veloxvid.com/assets/img/og-cover.jpg" />
+  <meta property="og:image" content="https://veloxvid.com/assets/img/og-cover-v2.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VeloxVid: do roteiro ao vídeo pronto, automaticamente" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Planos e preços — VeloxVid" />
+  <meta name="twitter:description" content="Mensal, trimestral ou anual: os três planos dão acesso completo ao VeloxVid. Veja o que a assinatura cobre e o que é pago à parte." />
+  <meta name="twitter:image" content="https://veloxvid.com/assets/img/og-cover-v2.jpg" />
 
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" href="/assets/img/icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="stylesheet" href="/assets/tokens.css" />
   <link rel="stylesheet" href="/assets/site.css" />
   <script>document.documentElement.classList.add('js');</script>
 
@@ -43,16 +50,24 @@
 
 <body>
 
+  <!-- Desenhos da marca e ícones de linha (Lucide, licença ISC), usados na página com <use> -->
+  <svg class="vv-sprite" aria-hidden="true" focusable="false">
+    <symbol id="vv-logo" viewBox="0 0 5122 825"><g style="fill:var(--vv-destaque)"><path d="M0.00 0.00 L0.00 825.00 L42.11 800.94 L212.05 121.17 Z"/><path d="M174.45 725.31 L318.83 642.81 L419.59 239.77 L311.31 177.89 Z"/><path d="M451.17 567.19 L721.88 412.50 L518.85 296.48 Z"/></g><path style="fill:var(--vv-texto-1)" transform="translate(919.88 82.50)" d="M212.0 660 4.0 0H180.0L316.0 526H319.0L452.0 0H628.0L420.0 660Z M642.0 660V0H804.0V660ZM763.0 660V525H1114.0V660ZM763.0 388V267H1068.0V388ZM763.0 135V0H1114.0V135Z M1152.0 660V0H1314.0V660ZM1180.0 660V522H1565.0V660Z M1870.0 674Q1800.0 674 1744.0 652.0Q1688.0 630 1649.0 587.0Q1610.0 544 1589.5 480.0Q1569.0 416 1569.0 333Q1569.0 215 1607.5 138.5Q1646.0 62 1715.5 24.0Q1785.0 -14 1876.0 -14Q1946.0 -14 2001.5 7.5Q2057.0 29 2096.0 72.0Q2135.0 115 2155.5 179.5Q2176.0 244 2176.0 329Q2176.0 415 2154.5 480.0Q2133.0 545 2092.5 588.0Q2052.0 631 1995.5 652.5Q1939.0 674 1870.0 674ZM1876.0 541Q1921.0 541 1950.5 518.5Q1980.0 496 1994.5 450.5Q2009.0 405 2009.0 336Q2009.0 263 1993.5 215.0Q1978.0 167 1947.5 142.5Q1917.0 118 1871.0 118Q1827.0 118 1797.0 141.5Q1767.0 165 1752.0 212.0Q1737.0 259 1737.0 329Q1737.0 382 1745.5 422.0Q1754.0 462 1771.5 488.5Q1789.0 515 1815.0 528.0Q1841.0 541 1876.0 541Z M2184.0 660 2377.0 333 2184.0 0H2376.0L2482.0 247H2484.0L2587.0 0H2784.0L2592.0 331L2785.0 660H2587.0L2485.0 407H2483.0L2376.0 660Z M2978.0 660 2770.0 0H2946.0L3082.0 526H3085.0L3218.0 0H3394.0L3186.0 660Z M3408.0 660V0H3571.0V660Z M3695.0 660V525H3866.0Q3904.0 525 3936.5 509.0Q3969.0 493 3989.0 451.5Q4009.0 410 4009.0 332Q4009.0 276 3998.0 238.0Q3987.0 200 3966.5 177.5Q3946.0 155 3916.5 145.0Q3887.0 135 3849.0 135H3695.0V0H3842.0Q3959.0 0 4033.0 39.0Q4107.0 78 4142.0 150.5Q4177.0 223 4177.0 324Q4177.0 402 4159.5 459.0Q4142.0 516 4111.0 555.0Q4080.0 594 4041.0 617.0Q4002.0 640 3958.0 650.0Q3914.0 660 3871.0 660ZM3621.0 660V0H3783.0V660Z"/></symbol>
+    <symbol id="vv-mark" viewBox="0 0 722 825"><g style="fill:var(--vv-destaque)"><path d="M0.00 0.00 L0.00 825.00 L42.11 800.94 L212.05 121.17 Z"/><path d="M174.45 725.31 L318.83 642.81 L419.59 239.77 L311.31 177.89 Z"/><path d="M451.17 567.19 L721.88 412.50 L518.85 296.48 Z"/></g></symbol>
+    <symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+
   <!-- ─── NAV ─── -->
   <nav id="nav" aria-label="Principal">
     <div class="container">
       <div class="nav-inner">
-        <a href="/" class="nav-logo" aria-label="VeloxVid, início"><img src="/assets/img/logo-64.png" alt="" width="28" height="28" />Velox<span>Vid</span></a>
+        <a href="/" class="nav-logo" aria-label="VeloxVid, início"><svg class="vv-logo" width="137" height="22" role="img" aria-label="VeloxVid"><use href="#vv-logo"/></svg></a>
         <ul class="nav-links" id="navLinks">
           <li><a href="/#how">Como funciona</a></li>
           <li><a href="/#features">Recursos</a></li>
           <li><a href="/#requisitos">Requisitos</a></li>
-          <li><a href="/planos" aria-current="page" style="color:var(--txt)">Planos</a></li>
+          <li><a href="/planos" aria-current="page">Planos</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li id="navAuthItem"><a href="/conta" id="navAuthLink">Entrar</a></li>
           <li id="navLogoutItem" style="display:none"><a href="#" id="navLogoutLink">Sair</a></li>
@@ -81,7 +96,7 @@
     <div class="container">
 
       <p class="renew-note">
-        <span class="renew-icon" aria-hidden="true">↻</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-refresh-cw"/></svg>
         <span><strong>Sua assinatura venceu?</strong> Escolha um ciclo e informe o mesmo e-mail da sua conta. A senha que você já usa continua valendo.</span>
       </p>
 
@@ -120,7 +135,7 @@
 
         <!-- Anual -->
         <div class="pricing-card featured">
-          <div class="pricing-badge best">⭐ Melhor valor</div>
+          <div class="pricing-badge best">Melhor valor</div>
           <h2 class="plan-name">Anual</h2>
           <div class="plan-cycle">COBRANÇA ANUAL</div>
           <div class="plan-price">
@@ -130,7 +145,7 @@
               <span class="period">/mês</span>
             </div>
           </div>
-          <div class="plan-total">R$ 2.988,00 cobrado anualmente · <span style="color:var(--green)">-17%</span></div>
+          <div class="plan-total">R$ 2.988,00 cobrado anualmente · <span class="plan-save">-17%</span></div>
           <button type="button" data-checkout="anual" class="btn-plan primary">Assinar agora</button>
         </div>
 
@@ -149,14 +164,14 @@
           <h2>O que a assinatura cobre</h2>
           <p>O aplicativo completo, sem recurso travado por plano.</p>
           <ul class="privacy-list">
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>Produção automática, do roteiro ao vídeo montado</li>
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>17 estilos, com peças gráficas e trilhas</li>
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>Cenas desenhadas, em qualquer estilo</li>
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>Editor de vídeo e busca de vídeos</li>
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>Transcrição no seu computador</li>
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>Roteiro e Cenas com o seu ChatGPT ou Claude; Thumbnail com o seu ChatGPT</li>
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>Até 3 computadores por conta</li>
-            <li class="privacy-item"><span class="check" aria-hidden="true">✓</span>Atualização automática</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Produção automática, do roteiro ao vídeo montado</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>17 estilos, com peças gráficas e trilhas</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Cenas desenhadas, em qualquer estilo</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Editor de vídeo e busca de vídeos</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Transcrição no seu computador</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Roteiro e Cenas com o seu ChatGPT ou Claude; Thumbnail com o seu ChatGPT</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Até 3 computadores por conta</li>
+            <li class="privacy-item"><span class="check" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Atualização automática</li>
           </ul>
         </div>
 
@@ -289,7 +304,7 @@
   <footer>
     <div class="container">
       <div class="footer-inner">
-        <a href="/" class="footer-logo">Velox<span>Vid</span></a>
+        <a href="/" class="footer-logo" aria-label="VeloxVid, início"><svg class="vv-logo" width="112" height="18" role="img" aria-label="VeloxVid"><use href="#vv-logo"/></svg></a>
         <ul class="footer-links">
           <li><a href="/planos">Planos</a></li>
           <li><a href="/termos">Termos de Uso</a></li>

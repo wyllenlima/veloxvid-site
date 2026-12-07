@@ -31,3 +31,15 @@ npm-debug.log*
 #Arquivos.md
 .md
 *.md
+
+# Cloudflare (pasta local do wrangler)
+.wrangler/
+
+# Pacote da marca (design/marca): ficam no git os tokens, as logos e os ícones do site.
+# Fora do git: o zip do pacote, as fontes TTF e os ícones do aplicativo (são do app, não do site)
+# e as imagens de referência (aplicacoes/), que não são telas finais.
+*.zip
+design/marca/fontes/
+design/marca/aplicacoes/
+design/marca/icones/app-icon*
+design/marca/icones/veloxvid.ico

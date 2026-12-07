@@ -208,7 +208,7 @@
     el.id = 'checkoutModal';
     el.innerHTML =
       '<div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">' +
-        '<button type="button" class="modal-close" aria-label="Fechar">✕</button>' +
+        '<button type="button" class="modal-close" aria-label="Fechar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>' +
         '<div class="modal-title" id="checkoutTitle">Criar conta</div>' +
         '<p class="modal-sub">Preencha para prosseguir com o pagamento</p>' +
         '<div class="plan-select" role="group" aria-label="Ciclo de cobrança">' + opts + '</div>' +
