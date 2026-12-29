@@ -12,7 +12,7 @@
 (function () {
   'use strict';
 
-  var RELEASE = 'v1.0.76';            // a tag da release no GitHub
+  var RELEASE = 'v1.5.3';             // a tag da release no GitHub
   var SIZE    = 'cerca de 380 MB';    // tamanho do VeloxVid-Setup.exe dessa release
 
   var URL = 'https://github.com/wyllenlima/VeloxVid-releases/releases/download/' + RELEASE + '/VeloxVid-Setup.exe';
